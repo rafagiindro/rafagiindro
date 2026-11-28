@@ -1,30 +1,38 @@
 <img src="banner-animado.svg" width="100%" alt="Rafael Gindro — Tecnologia, aprendizado e desenvolvimento.">
 
-## Sobre mim
+## 👨‍💻 Sobre mim
 
-Estudante de **Engenharia de Software** (Cruzeiro do Sul), focado em **desenvolvimento web** e **banco de dados**.
+Estudante de **Engenharia de Software** (Cruzeiro do Sul), focado em **desenvolvimento web** e **banco de dados**.  
 Gosto de entender como as coisas funcionam, resolver problemas e transformar ideias em projetos práticos — do código ao deploy.
 
-🎯 **Em busca de:** estágio ou vaga júnior em desenvolvimento web / suporte técnico / dados  
-🌎 **Inglês avançado** — leio documentação e me comunico em inglês
+## 🎯 Objetivo profissional
 
-## Tecnologias
+- Estágio ou vaga júnior em **desenvolvimento web**, **suporte técnico** ou **dados**
+- 🌎 **Inglês avançado** — leio documentação e me comunico em inglês
+
+## 🛠️ Tecnologias por setor
 
 <img src="tecnologias-escudos.svg" width="704" alt="HTML, CSS, JavaScript e SQL em escudos coloridos">
 
-**Front-end:** HTML5 · CSS3 · JavaScript (responsividade, DOM, Flexbox/Grid)  
-**Banco de dados:** Modelagem conceitual e lógica · MySQL · SQL  
-**Ferramentas:** Git · GitHub · VS Code · Docker · Linux
+| Setor | Tecnologias |
+| --- | --- |
+| 🎨 **Front-end** | HTML5 · CSS3 · JavaScript (responsividade, DOM, Flexbox/Grid) |
+| 🗄️ **Banco de dados** | SQL · MySQL · Modelagem conceitual e lógica |
+| ⚙️ **DevOps e infraestrutura** | Docker · Linux |
+| 🧰 **Ferramentas** | Git · GitHub · VS Code |
+| 🔐 **Segurança** | Desenvolvimento seguro (em estudo) |
 
-## Estudando agora
+## 📚 Estudando agora
 
-- 📚 Algoritmos e estruturas de dados
-- 🗄️ Modelagem de Banco de Dados (projeto prático de controle de estoque e entregas)
-- 🐳 Containers com Docker e administração Linux
-- 🔐 Segurança da informação, com foco em desenvolvimento seguro
+| Setor | Tema |
+| --- | --- |
+| 🧠 Fundamentos | Algoritmos e estruturas de dados |
+| 🗄️ Banco de dados | Modelagem de BD — projeto prático de controle de estoque e entregas |
+| ⚙️ Infraestrutura | Containers com Docker e administração Linux |
+| 🔐 Segurança | Segurança da informação com foco em desenvolvimento seguro |
 
 
-## Projetos em destaque
+## 🚀 Projetos em destaque
 
 <img src="projetos-capas.svg" width="100%" alt="Portfólio pessoal e Instituto Caminhos do Bem">
 
@@ -35,11 +43,13 @@ Gosto de entender como as coisas funcionam, resolver problemas e transformar ide
 | [Explorar projeto →](https://github.com/rafagiindro/Portfolio) | [Explorar projeto →](https://github.com/rafagiindro/ONG) |
 
 
-## Atividade e linguagens
+## 📊 Atividade e linguagens
 
 <img src="graficos-perfil.svg" width="100%" alt="Indicadores reais, rosca, barras, faixa de linguagens, linha de atividade e colunas mensais">
 
-## 🐍 Snake
+## 🎮 Contribuições animadas
+
+### 🐍 Snake
 
 
 <picture>
@@ -49,7 +59,7 @@ Gosto de entender como as coisas funcionam, resolver problemas e transformar ide
 </picture>
 
 
-## 👻 Pac-Man
+### 👻 Pac-Man
 
 
 <img src="pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man amarelo e fantasmas coloridos percorrendo minhas contribuições no GitHub.">

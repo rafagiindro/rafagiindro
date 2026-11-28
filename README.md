@@ -12,7 +12,7 @@ Gosto de entender como as coisas funcionam, resolver problemas e transformar ide
 
 ## 🛠️ Tecnologias por setor
 
-<img src="tecnologias-escudos.svg" width="704" alt="Tecnologias por setor: Front-end, Banco de dados, Linux e infraestrutura, Linguagens de script, Segurança e Ferramentas">
+<img src="tecnologias-escudos.svg" width="704" alt="Tecnologias por setor: Front-end, Banco de dados, Linux e infraestrutura, Linguagens de script, Red Team, Ferramentas e Laboratórios de prática">
 
 | Setor | Tecnologias |
 | --- | --- |
@@ -20,8 +20,9 @@ Gosto de entender como as coisas funcionam, resolver problemas e transformar ide
 | 🗄️ **Banco de dados** | SQL · MySQL · Modelagem conceitual e lógica |
 | 🐧 **Linux e infraestrutura** | Linux · Docker · VirtualBox |
 | 💻 **Linguagens de script** | Python · Bash |
-| 🔐 **Segurança** | Kali Linux · Nmap |
+| 🎯 **Red Team** | Kali Linux · Nmap · Metasploit |
 | 🧰 **Ferramentas** | Git · GitHub · VS Code |
+| 🧪 **Laboratórios de prática** | TryHackMe · Hack The Box |
 
 ## 📚 Estudando agora
 

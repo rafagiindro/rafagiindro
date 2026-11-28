@@ -20,7 +20,7 @@ Gosto de entender como as coisas funcionam, resolver problemas e transformar ide
 | 🗄️ **Banco de dados** | SQL · MySQL · Modelagem conceitual e lógica |
 | 🐧 **Linux e infraestrutura** | Linux · Docker · VirtualBox |
 | 💻 **Linguagens de script** | Python · Bash |
-| 🎯 **Red Team** | Kali Linux · Nmap · Metasploit |
+| 🎯 **Red Team** | Kali Linux · Nmap · Metasploit · Burp Suite · John the Ripper · Hashcat · Hydra · BeEF · Nikto · sqlmap · Wireshark |
 | 🧰 **Ferramentas** | Git · GitHub · VS Code |
 | 🧪 **Laboratórios de prática** | TryHackMe · Hack The Box |
 
